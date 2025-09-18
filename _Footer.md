@@ -74,7 +74,10 @@ A seguir está a lista de classes candidatas para cada cenário, que ajudou no e
   * cadastrarONG()
 
 ## Relacionamentos
+
    Candidato → Voluntário: Herança pois Voluntário herda de Candidato
+
    Aprovador → Candidato: Associação, uma vez que o aprovador aprova ou rejeita candidatos
+
    Voluntário ↔ ONG: Associação, sendo que um voluntário pode se vincular a uma ou várias ONGs e uma ONG pode ter vários voluntários
 
