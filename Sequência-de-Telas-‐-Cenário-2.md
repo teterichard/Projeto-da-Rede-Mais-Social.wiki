@@ -1,3 +1,5 @@
+# **Caso de Uso Aprova Afiliação – Voluntário**
+
 O fluxo de aprovação envolve a comuniação do candidato com as ong por meio de um representante da 'Rede + Social'. O Representante avalia os perfil ds candidatos e podendo aprovar ou rejeitar a solicitação de afiliação. O objetivo é tornar os candidatos em voluntarios, criando um login da rede para eles além de enviar uma lista de sugestão de ONGs para afiliação.
 
 # Sequência de Telas
