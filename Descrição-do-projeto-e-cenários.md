@@ -10,7 +10,7 @@ A segunda parte do processo é a aprovação. Nessa etapa, representantes da Red
 
 Ademais, o projeto também possui alguns requisitos não funcionais, como o processo de solicitação de afiliação, que deve ser simples e rápido, levando em média menos de sete minutos para ser concluído. Já a aprovação, feita pelos representantes da Rede Mais Social, deve ser possível em menos de quinze minutos. O sistema também deve ser ágil em termos de desempenho, garantindo que consultas e armazenamentos de informações ocorram em poucos segundos.
 
-A seguir está a lista de classes candidatas para cada cenário, que ajudou no entendimento e desenvolvimento das telas/protótipo e o diagrama de classes do Dominio para os cenários do sistema do Rede Mais Social, que você pode conferir aqui na wiki também!
+A seguir está a lista de classes candidatas para cada cenário, que ajudou no entendimento e desenvolvimento das [telas/protótipo](https://www.figma.com/design/kBt6shIooyovAo2LSgMpM0/Work?node-id=0-1&t=xIehn6rEvbsqs997-1) e o diagrama de classes do Dominio [diagrama de classes do Dominio](https://www.figma.com/board/4qwtVDm4hHh7jz6ZtiJx0L/Fluxo-VivoBadges-y-otras-cositas-m%C3%A1s?node-id=0-1&t=l7brBI898pUVwAuK-1) para os cenários do sistema do Rede Mais Social, que você pode conferir aqui na wiki também!
 
 
 -Classe Candidato
