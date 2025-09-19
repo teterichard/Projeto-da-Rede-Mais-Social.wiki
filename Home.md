@@ -24,9 +24,9 @@
          - Desenvolvimento de telas fluxo alternativo do cenário 1: Carolyne Gomes Silva
          - Criação da página cenário 1: Maria Teresa Richard Dias
          - Desenvolvimento de telas fluxo principal do cenário 2: Maria Teresa Richard Dias
-         - Desenvolvimento de telas fluxo alternativo do cenário 2: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Desenvolvimento de telas fluxo alternativo do cenário 2: Carolyne Gomes Silva
          - Criação da página cenário 2: Carolyne Gomes Silva
-         - Desenvolvimento do Diagrama de Classes de Domínio: Carolyne Gomes Silva
+         - Desenvolvimento do Diagrama de Classes de Domínio: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação da página de Diagrama de Classes de Domínio: Carolyne Gomes Silva
          - Criação de página descrição: Maria Teresa Richard Dias
          - Criação de página Home: Maria Teresa Richard Dias
