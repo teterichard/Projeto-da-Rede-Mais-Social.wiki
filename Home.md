@@ -1,13 +1,13 @@
 
-#                                                         PROJETO REDE MAIS SOCIAL
+#                                                      PROJETO REDE MAIS SOCIAL
 
 
-                                FACULDADE DE COMPUTAÇÃO E INFORMÁTICA - UNIVERSIDADE PRESBITERIANA MACKENZIE
+                             FACULDADE DE COMPUTAÇÃO E INFORMÁTICA - UNIVERSIDADE PRESBITERIANA MACKENZIE
 
 
-                                                           CIÊNCIA DA COMPUTAÇÃO
+                                                        CIÊNCIA DA COMPUTAÇÃO
 
-                                       DISCIPLINA PROJETO DE SOFTWARE - PROFESSORA ANA CLAUDIA ROSSI
+                                     DISCIPLINA PROJETO DE SOFTWARE - PROFESSORA ANA CLAUDIA ROSSI
 
 
 
