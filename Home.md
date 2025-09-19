@@ -30,7 +30,7 @@
          - Criação da página de Diagrama de Classes de Domínio: Carolyne Gomes Silva
          - Criação de página descrição: Maria Teresa Richard Dias
          - Criação de página Home: Maria Teresa Richard Dias
-         - Criação de página Home: Maria Teresa Richard Dias
+         - Criação de página ReadMe: Carolyne Gomes Silva
 
       LINKS DOS FIGMAS
 [Protótipo (Sequencia de Telas)](https://www.figma.com/design/kBt6shIooyovAo2LSgMpM0/Work?node-id=0-1&t=xIehn6rEvbsqs997-1)
