@@ -28,6 +28,8 @@
          - Criação da página cenário 2: Carolyne Gomes Silva
          - Desenvolvimento do Diagrama de Classes de Domínio: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação da página de Diagrama de Classes de Domínio: Carolyne Gomes Silva
+         - Desenvolvimento do Diagrama de Classes de Sequência: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Criação da página de Diagrama de Classes de Sequência: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação de página descrição: Maria Teresa Richard Dias
          - Criação de página Home: Maria Teresa Richard Dias
          - Criação de página ReadMe: Carolyne Gomes Silva
