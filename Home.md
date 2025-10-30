@@ -29,6 +29,10 @@
          - Desenvolvimento do Diagrama de Classes de Domínio: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação da página de Diagrama de Classes de Domínio: Carolyne Gomes Silva
          - Desenvolvimento do Diagrama de Classes de Sequência: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Criação da página de Modelo entidade relacionamento: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Desenvolvimento do Modelo entidade relacionamento: Carolyne Gomes Silva e Maria Teresa Richard Dias
+         - Criação da página de Script de Construção do Banco de dados: Carolyne Gomes Silva
+         - Desenvolvimento do Script de Construção do Banco de dados: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação da página de Diagrama de Classes de Sequência: Carolyne Gomes Silva e Maria Teresa Richard Dias
          - Criação de página descrição: Maria Teresa Richard Dias
          - Criação de página Home: Maria Teresa Richard Dias
